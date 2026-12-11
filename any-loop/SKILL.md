@@ -42,8 +42,9 @@ Add this to the round 1 brief. Drop the first line when there are more rounds:
 This is the only round. Report everything now, most severe first.
 After the findings, answer both:
 SILENT: what could this change break that no test, CI check, or deploy would
-show? Name the most likely case, the file:line, and how you checked it. If
-you found none, say what you checked.
+show? Think past the code: quotas, caches, stale data, a page that loads with
+pieces missing. Name the most likely case, the file:line, and how you checked
+it. If you found none, say what you checked.
 TESTS: which added tests would you delete? Name each one that would not fail
 on a real bug, or repeats another test.
 ```

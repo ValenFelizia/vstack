@@ -37,6 +37,9 @@ full-send.
 - **Everything else:** `sol-loop`, one round. If Sol wrote the change or you
   cannot reach it, use `any-loop`.
 
+Whichever it is, end the brief with the SILENT and TESTS questions from
+[any-loop](../any-loop/SKILL.md).
+
 One round replaces the budgets in those skills. Answer every finding, then
 prove your fixes yourself.
 
@@ -53,7 +56,8 @@ hold:
 2. **It settles nothing the user would want a say in**, such as product
    behavior, UX, or direction.
 3. **You can state the one fact that makes it safe and you proved it** by
-   running real code. Write that fact and its proof in the PR.
+   running real code, with the review's SILENT case ruled out. Write that fact
+   and its proof in the PR.
 
 The size of the diff is not on the list. In doubt, hold.
 
