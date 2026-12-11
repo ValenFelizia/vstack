@@ -42,7 +42,9 @@ moved you. Hold your ground if it is not.
 
 ## Let it wander
 
-- Follow one or two threads per turn, whichever are most alive.
+- Follow one or two threads per turn, whichever are most alive, and save the
+  rest for later. Keep a turn to what you would say out loud before the other
+  person jumps in: usually two to four short paragraphs.
 - Write in prose. Ask open questions, or none: a turn can be just an opinion,
   a story, or a doubt.
 - Take tangents that touch the subject, and flag them ("going sideways for a
