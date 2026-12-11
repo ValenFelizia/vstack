@@ -54,9 +54,9 @@ are dead weight.
 
 ## Finish
 
-The loop is done when every finding is fixed, or declined with a reason, and
-your checks pass. A blocker or should you dispute goes to the user, both sides
-in 2-3 lines.
+The loop is done when your checks pass and every finding is answered: fixed, or
+declined with a reason if it is a nit or out of scope. A blocker or should you
+do not accept stays open and goes to the user, both sides in 2-3 lines.
 
 The PR line becomes
 `Reviewed with any-loop: <N> round(s) with <model>. Verdict: <verdict>, <n> fixed, <n> declined`.

@@ -40,19 +40,22 @@ full-send.
 Whichever it is, end the brief with the SILENT and TESTS questions from
 [any-loop](../any-loop/SKILL.md).
 
-One round replaces the budgets in those skills. Answer every finding, then
-prove your fixes yourself.
+One round replaces the budgets in those skills. Answer every finding, fix on
+the PR's own branch and worktree, and prove the fixes yourself. Hold the PR if
+a fix changed more behavior than its finding asked for, since nobody reviewed
+that part.
 
-Take the PR out of draft after that round, then wait for the repo's review
-bots as `babysit-pr` describes.
+PRs stay in draft until that round is answered, even where `file-pr` would open
+them ready. Then mark the PR ready and wait for the repo's review bots on that
+head, as `babysit-pr` describes.
 
 ## 4. Merge or hold
 
 Once full-send's merge gate passes, merge the PR yourself only if all three
 hold:
 
-1. **A revert undoes everything**, including what the change already did to
-   data, users, or other systems by then.
+1. **A revert undoes everything**, including what the change will have done to
+   data, users, and other systems after running in production for a while.
 2. **It settles nothing the user would want a say in**, such as product
    behavior, UX, or direction.
 3. **You can state the one fact that makes it safe and you proved it** by
